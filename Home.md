@@ -48,7 +48,11 @@ Use o menu à direita para navegar pelos tópicos.
 Os textos e blocos desta seção podem ser editados via menu **"Globals"** no painel administrativo. Esses dados aparecem em diversas partes do site.
 
 ### Páginas editáveis:
+- [Página Inicial (Home)](./Pagina-Home)
 - [Página Adote](./Editar-Adote)
 - [Página Apadrinhe](./Pagina-Apadrinhe)
 - [Página Sobre](./Pagina-Sobre)
-- [Página Inicial (Home)](./Pagina-Home)
+- [Página Colabore](./Pagina-Colabore)
+- [Página Políticas de Adoção](./Pagina-Politicas-de-adocao)
+- [Página Políticas de Apadrinhamento](./Pagina-Politicas-de-Apadrinhamento)
+
