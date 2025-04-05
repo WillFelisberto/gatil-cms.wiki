@@ -1,6 +1,6 @@
 # 🐾 Bem-vindo ao Gatil CMS
 
-Este sistema permite que você gerencie facilmente o conteúdo do site de seu gatil, incluindo adoções, apadrinhamentos e cadastro de animais, usuários e tutores.
+Este sistema permite que você gerencie facilmente o conteúdo do site de seu gatil, incluindo adoções, apadrinhamentos, cadastro de animais, usuários, tutores e textos do site.
 
 Use o menu à direita para navegar pelos tópicos.
 
@@ -20,7 +20,6 @@ Use o menu à direita para navegar pelos tópicos.
 - [Como acessar o painel](./Como-acessar-o-painel)
 - [Cadastrar um novo gatinho](./Cadastrar-um-gatinho)
 - [Gerenciar adoções](./Gerenciar-adoções)
-- [Editar conteúdo do site](./Editar-conteúdo)
 
 ---
 
@@ -45,4 +44,11 @@ Use o menu à direita para navegar pelos tópicos.
 ---
 
 ## 🌐 Conteúdo do site
-- [Editar conteúdo do site](./Editar-conteúdo)
+
+Os textos e blocos desta seção podem ser editados via menu **"Globals"** no painel administrativo. Esses dados aparecem em diversas partes do site.
+
+### Páginas editáveis:
+- [Página Adote](./Editar-Adote)
+- [Página Apadrinhe](./Editar-Apadrinhe)
+- [Página Sobre](./Editar-Sobre)
+- [Página Inicial (Home)](./Editar-Home)
