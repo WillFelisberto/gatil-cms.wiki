@@ -1,4 +1,4 @@
-## Gerenciar Apadrinhamentos
+## 🐾 Gerenciar Apadrinhamentos
 
 Apadrinhamentos são contribuições mensais feitas por padrinhos para ajudar um ou mais gatos, ou o projeto como um todo.
 
@@ -7,7 +7,6 @@ Apadrinhamentos são contribuições mensais feitas por padrinhos para ajudar um
 ### 📌 Onde encontrar?
 
 No painel de administração: `Conteúdo > Apadrinhamentos`  
-
 
 ---
 
@@ -39,9 +38,16 @@ No painel de administração: `Conteúdo > Apadrinhamentos`
 
 ### 🔁 Atualizações automáticas
 
-- **Data da última atualização**: preenchida manualmente ou ajustada conforme necessário.
-- **Próxima atualização**: calculada automaticamente com base na data da última atualização.
-- **Apadrinhamento ativo?**: marca se o pagamento está confirmado.
+#### 🧠 Regras automáticas do sistema
+
+- Sempre que a **data da última atualização** é preenchida ou editada, o sistema calcula automaticamente a **"Próxima atualização"**, somando **7 dias**.
+- Essa funcionalidade garante que o acompanhamento do apadrinhamento fique em dia sem precisar de preenchimento manual.
+
+#### 🎨 Destaque visual para atrasos
+
+- A coluna **"Próxima atualização"** possui um destaque visual no painel:
+  - Se a data já passou e o apadrinhamento ainda não foi atualizado, a célula será **exibida em vermelho**, indicando que está **atrasada**.
+- Isso ajuda a identificar rapidamente os apadrinhamentos que precisam de atenção.
 
 ---
 
@@ -57,7 +63,8 @@ Use as colunas padrões do painel para acompanhar:
 - Nome do gato
 - Nome do padrinho
 - Valor mensal
-- Próxima atualização
+- Próxima atualização (**fica vermelha quando está atrasada**)
 - Status (ativo/inativo)
 - WhatsApp para contato rápido
 
+---
