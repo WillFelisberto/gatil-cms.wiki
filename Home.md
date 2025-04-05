@@ -16,6 +16,16 @@ Use o menu à direita para navegar pelos tópicos.
 
 ---
 
+## ✉️ Notificações automáticas
+
+### Novos apadrinhamentos
+Sempre que um novo apadrinhamento for realizado no site, todos os usuários com o cargo **admin** e a **flag de notificações ativada** em seu cadastro receberão um **e-mail automático** com os detalhes do novo apadrinhamento.
+
+### Apadrinhamentos sem atualização
+Apadrinhamentos que não forem atualizados por **mais de 7 dias** irão gerar uma **notificação automática por e-mail** para os usuários **admin com notificações ativas**, lembrando sobre a inatividade.
+
+---
+
 ## 🚀 Comece por aqui
 - [Como acessar o painel](./Como-acessar-o-painel)
 - [Cadastrar um novo gatinho](./Cadastrar-um-gatinho)
@@ -55,4 +65,3 @@ Os textos e blocos desta seção podem ser editados via menu **"Globals"** no pa
 - [Página Colabore](./Pagina-Colabore)
 - [Página Políticas de Adoção](./Pagina-Politicas-de-adocao)
 - [Página Políticas de Apadrinhamento](./Pagina-Politicas-de-Apadrinhamento)
-
