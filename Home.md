@@ -22,7 +22,7 @@ Use o menu à direita para navegar pelos tópicos.
 Sempre que um novo apadrinhamento for realizado no site, todos os usuários com o cargo **admin** e a **flag de notificações ativada** em seu cadastro receberão um **e-mail automático** com os detalhes do novo apadrinhamento.
 
 ### Apadrinhamentos sem atualização
-Apadrinhamentos que não forem atualizados por **mais de 7 dias** irão gerar uma **notificação automática por e-mail** para os usuários **admin com notificações ativas**, lembrando sobre a inatividade.
+Apadrinhamentos que não forem atualizados por **mais de 7 dias** irão gerar uma **notificação automática por e-mail** para os usuários **admin com notificações ativas**, lembrando sobre a falta de atualiza. Atualize o campo `Data da última atualização`, para zerar o contador novamente.
 
 ---
 
