@@ -49,6 +49,6 @@ Os textos e blocos desta seção podem ser editados via menu **"Globals"** no pa
 
 ### Páginas editáveis:
 - [Página Adote](./Editar-Adote)
-- [Página Apadrinhe](./Editar-Apadrinhe)
-- [Página Sobre](./Editar-Sobre)
-- [Página Inicial (Home)](./Editar-Home)
+- [Página Apadrinhe](./Pagina-Apadrinhe)
+- [Página Sobre](./Pagina-Sobre)
+- [Página Inicial (Home)](./Pagina-Home)
